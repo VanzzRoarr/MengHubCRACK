@@ -1,20 +1,3 @@
---[this file was generated using luasix v1.2.1]     
---[[                                            
-.---.                                                       
-|   |                                .--.                   
-|   |                                |__|                   
-|   |                                .--.                   
-|   |               __               |  | ____     _____    
-|   |   _    _   .:--.'.         _   |  |`.   \  .'    /    
-|   |  | '  / | / |   \ |      .' |  |  |  `.  `'    .'     
-|   | .' | .' | `" __ | |     .   | /|  |    '.    .'       
-|   | /  | /  |  .'.''| |   .'.'| |//|__|    .'     `.      
-'---'|   `'.  | / /   | |_.'.'.-'  /       .'  .'`.   `.    
-     '   .'|  '/\ \._,\ '/.'   \_.'      .'   /    `.   `.  
-      `-'  `--'  `--'  `"               '----'       '----' 
-          luasix. © 2027. all rights reserved.
-                  feat. cat, elhubski
-]]
 
 local Players, CoreGui, TextService, UserInputService, PathfindingService, SoundService
 local localPlayer, flag, flag2, ReplicatedStorage, Workspace, currentCamera, RunService, playerGui
